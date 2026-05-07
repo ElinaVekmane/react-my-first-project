@@ -20,7 +20,7 @@ function App() {
 
   return (
     <div className="app">
-      <h1>My First React App</h1>
+      <h1>My first commit of my first React App</h1>
       <section className="grid">
         {users.map(user => (
           <User key={user.id} name={user.name} mail={user.mail} image={user.image} />
